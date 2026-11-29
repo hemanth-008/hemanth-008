@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" width="100%" role="img" aria-label="Architecture Map of Three Core Engineering Pillars">
+  <defs>
+    <pattern id="grid24a" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#8DD3FF" stroke-width="0.6" stroke-opacity="0.06" />
+    </pattern>
+  </defs>
+  <style>
+    .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace; }
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+  </style>
+
+  <rect width="1000" height="280" fill="#0B2545" rx="2" />
+  <rect x="12" y="12" width="976" height="256" fill="url(#grid24a)" stroke="#8DD3FF" stroke-opacity="0.35" stroke-width="1" rx="2" />
+
+  <!-- Header bar -->
+  <text x="32" y="38" class="mono" font-size="11" font-weight="700" fill="#8DD3FF" letter-spacing="1.4">03 // SYSTEMS ARCHITECTURE MAP</text>
+  <text x="968" y="38" text-anchor="end" class="mono" font-size="10" fill="#9FB6D3">3 DOMAINS → 7 REPOSITORIES</text>
+  <line x1="32" y1="48" x2="968" y2="48" stroke="#1F4577" stroke-width="1" />
+
+  <!-- PILLAR 1: DIGITAL TWINS & SIMULATION -->
+  <rect x="32" y="66" width="296" height="128" fill="#13315C" stroke="#8DD3FF" stroke-opacity="0.45" stroke-width="1" rx="2" />
+  <text x="48" y="88" class="mono" font-size="10" font-weight="700" fill="#FFD166" letter-spacing="1">PILLAR 01 // DIGITAL TWINS</text>
+  <text x="48" y="110" class="sans" font-size="15" font-weight="700" fill="#EEF4ED">Simulation &amp; Telemetry</text>
+  <line x1="48" y1="120" x2="312" y2="120" stroke="#1F4577" stroke-width="1" />
+  <text x="48" y="139" class="mono" font-size="11" fill="#8DD3FF">▸ codestorm (FleetTwin)</text>
+  <text x="48" y="158" class="mono" font-size="11" fill="#9FB6D3">▸ NeuraXproject (QualityTwin)</text>
+  <text x="48" y="177" class="mono" font-size="11" fill="#9FB6D3">▸ AI_digital_twin_city</text>
+
+  <!-- PILLAR 2: APPLIED AI & EDTECH -->
+  <rect x="352" y="66" width="296" height="128" fill="#13315C" stroke="#8DD3FF" stroke-opacity="0.45" stroke-width="1" rx="2" />
+  <text x="368" y="88" class="mono" font-size="10" font-weight="700" fill="#8DD3FF" letter-spacing="1">PILLAR 02 // APPLIED AI &amp; ML</text>
+  <text x="368" y="110" class="sans" font-size="15" font-weight="700" fill="#EEF4ED">Inference &amp; Adaptive Graphs</text>
+  <line x1="368" y1="120" x2="632" y2="120" stroke="#1F4577" stroke-width="1" />
+  <text x="368" y="139" class="mono" font-size="11" fill="#8DD3FF">▸ the-primer (EN/HI/TE AI Tutor)</text>
+  <text x="368" y="158" class="mono" font-size="11" fill="#9FB6D3">▸ my-app (WildGuard Fire ML)</text>
+  <text x="368" y="177" class="mono" font-size="10.5" fill="#9FB6D3" fill-opacity="0.8">Calibrated Thresholds · Gemini Eval</text>
+
+  <!-- PILLAR 3: FULL-STACK PLATFORMS -->
+  <rect x="672" y="66" width="296" height="128" fill="#13315C" stroke="#8DD3FF" stroke-opacity="0.45" stroke-width="1" rx="2" />
+  <text x="688" y="88" class="mono" font-size="10" font-weight="700" fill="#8DD3FF" letter-spacing="1">PILLAR 03 // WEB PLATFORMS</text>
+  <text x="688" y="110" class="sans" font-size="15" font-weight="700" fill="#EEF4ED">Community &amp; EdTech Hubs</text>
+  <line x1="688" y1="120" x2="952" y2="120" stroke="#1F4577" stroke-width="1" />
+  <text x="688" y="139" class="mono" font-size="11" fill="#8DD3FF">▸ athletex-platform</text>
+  <text x="688" y="158" class="mono" font-size="11" fill="#8DD3FF">▸ AgriSeniorJuniorGuide</text>
+  <text x="688" y="177" class="mono" font-size="10.5" fill="#9FB6D3" fill-opacity="0.8">Realtime Brackets · Zero-Build EdTech</text>
+
+  <!-- Orthogonal blueprint leader lines into deployment bus -->
+  <g stroke="#8DD3FF" stroke-width="1.2" fill="none">
+    <path d="M 180 194 V 214 H 500 V 224" />
+    <path d="M 500 194 V 224" />
+    <path d="M 820 194 V 214 H 500" />
+  </g>
+  <g fill="#FFD166">
+    <circle cx="180" cy="194" r="3" />
+    <circle cx="500" cy="194" r="3" />
+    <circle cx="820" cy="194" r="3" />
+    <circle cx="500" cy="214" r="3.5" />
+  </g>
+
+  <!-- Deployment & Runtime Bus -->
+  <rect x="130" y="224" width="740" height="30" fill="#13315C" stroke="#FFD166" stroke-opacity="0.65" stroke-width="1" rx="2" />
+  <text x="500" y="243" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#EEF4ED" letter-spacing="1.1">
+    DEPLOYMENT BUS: VERCEL (4 LIVE) · SUPABASE POSTGRES · DOCKER COMPOSE · KUBERNETES
+  </text>
+</svg>

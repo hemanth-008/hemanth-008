@@ -1,179 +1,47 @@
-<div align="center">
+<p align="left">
+  <img src="./assets/blueprint-hero.svg" width="100%" alt="Hemanth Surya — Blueprint Engineer Profile Header" />
+</p>
 
-<!-- HEADER WAVE -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:58a6ff&height=220&section=header&text=Hemanth%20Surya&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Builder%20%7C%20Dreamer%20%7C%20Code%20Alchemist&descSize=18&descAlignY=55&descColor=8b949e"/>
-
-<!-- ANIMATED TYPING -->
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=100&lines=%F0%9F%94%AD+Exploring+AI+%7C+Building+the+Future;%F0%9F%9A%80+From+Idea+%E2%86%92+Prototype+%E2%86%92+Production;%F0%9F%8C%B1+Growing+one+commit+at+a+time" alt="Typing SVG" /></a>
-
-<br/>
-
-<!-- SOCIAL BADGES -->
-[![GitHub](https://img.shields.io/badge/GitHub-hemanth--008-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hemanth-008)
-[![Gmail](https://img.shields.io/badge/Gmail-suryahemanth0-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:suryahemanth0@gmail.com)
-[![Profile Views](https://komarev.com/ghpvc/?username=hemanth-008&style=for-the-badge&color=58a6ff&label=PROFILE+VIEWS)](https://github.com/hemanth-008)
-
-</div>
+**Quick Links:** [GitHub](https://github.com/hemanth-008) · [Email](mailto:suryahemanth0@gmail.com) · **Live Deployments:** [FleetTwin](https://codestorm-alpha.vercel.app) · [The Primer](https://the-primer-zeta.vercel.app) · [AthleteX](https://athletex-platform.vercel.app) · [AgriGuide](https://agriseniorjuniorguide.vercel.app)
 
 ---
 
-## `> whoami` 🧬
+### `00` · Engineering Brief
 
-```yaml
-name: Hemanth Surya
-handle: hemanth-008
-title: Full-Stack Developer & AI Enthusiast
-mission: Building intelligent systems that solve real-world problems
-currently:
-  - 🧠 Training neural networks & breaking things (on purpose)
-  - 🌾 Bridging tech & agriculture
-  - 🏋️ Powering sports with data
-  - 🏙️ Simulating digital twin cities
-fun_fact: "I deploy to Vercel before my coffee gets cold ☕"
-```
+I design and ship **digital twins**, **applied ML pipelines**, and **full-stack web systems**. My work focuses on turning complex simulations—whether a `200 × 200 m` autonomous robotics arena running at `5 Hz`, an industrial defect-economics model, or a trilingual (`EN / HI / TE`) adaptive learning graph—into usable software deployed in production.
+
+- **7 public repositories** spanning `2.01 MB` across Python, Jupyter Notebooks, TypeScript, and web infrastructure.
+- **4 live production applications** hosted on Vercel, backed by Supabase Postgres, Docker Compose, and Kubernetes configs.
+- Every system ships with clear domain contracts, calibrated evaluation thresholds, and explicit fallbacks.
 
 ---
 
-## ⚡ Tech Arsenal
+<p align="left">
+  <img src="./assets/systems-matrix.svg" width="100%" alt="Codebase Language Telemetry and Production Stack Specification" />
+</p>
 
-<div align="center">
+<br/>
 
-#### 🧠 Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-#### 🛠️ Frameworks & Tools
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-</div>
+<p align="left">
+  <img src="./assets/architecture-map.svg" width="100%" alt="Systems Architecture Map: Digital Twins, Applied AI, and Web Platforms" />
+</p>
 
 ---
 
-## 🚀 Featured Projects
+### `04` · Shipped Systems Index
 
-<div align="center">
-
-<table>
-<tr>
-<td width="50%">
-
-### 🧠 NeuraX Project
-<a href="https://github.com/hemanth-008/NeuraXproject">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=hemanth-008&repo=NeuraXproject&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=8b949e" />
-</a>
-<br/>
-<sub>🔬 AI/ML experimentation playground with Jupyter notebooks</sub>
-
-</td>
-<td width="50%">
-
-### ⚡ CodeStorm
-<a href="https://github.com/hemanth-008/codestorm">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=hemanth-008&repo=codestorm&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=8b949e" />
-</a>
-<br/>
-<sub>⭐ Starred project • <a href="https://codestorm-alpha.vercel.app">Live Demo →</a></sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🏙️ AI Digital Twin City
-<a href="https://github.com/hemanth-008/AI_digital_twin_city">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=hemanth-008&repo=AI_digital_twin_city&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=8b949e" />
-</a>
-<br/>
-<sub>🌐 Simulating smart cities with AI-driven digital twins</sub>
-
-</td>
-<td width="50%">
-
-### 🏋️ AthleteX Platform
-<a href="https://github.com/hemanth-008/athletex-platform">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=hemanth-008&repo=athletex-platform&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=8b949e" />
-</a>
-<br/>
-<sub>🏆 Sports analytics platform • <a href="https://athletex-platform.vercel.app">Live Demo →</a></sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🌾 AgriGuide
-<a href="https://github.com/hemanth-008/AgriSeniorJuniorGuide">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=hemanth-008&repo=AgriSeniorJuniorGuide&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=8b949e" />
-</a>
-<br/>
-<sub>🌱 Agriculture knowledge platform • <a href="https://agriseniorjuniorguide.vercel.app">Live Demo →</a></sub>
-
-</td>
-<td width="50%">
-
-### 📚 The Primer
-<a href="https://github.com/hemanth-008/the-primer">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=hemanth-008&repo=the-primer&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=8b949e" />
-</a>
-<br/>
-<sub>📖 Interactive learning app • <a href="https://the-primer-zeta.vercel.app">Live Demo →</a></sub>
-
-</td>
-</tr>
-</table>
-
-</div>
+| ID | System | Specification & Scope | Stack | Endpoint |
+| :--- | :--- | :--- | :--- | :--- |
+| `01` | **[FleetTwin (`codestorm`)](https://github.com/hemanth-008/codestorm)** | Multi-agent digital twin (`R1` rover, `D1` drone, `G1` AGV) operating on a `200 × 200 m` metric arena at `5 Hz` telemetry (`DT = 0.2 s`), typed via Pydantic contracts and containerized for K8s. | `Python` `JS` `Docker` `K8s` | [**Live ↗**](https://codestorm-alpha.vercel.app) |
+| `02` | **[QualityTwin (`NeuraXproject`)](https://github.com/hemanth-008/NeuraXproject)** | Quality-aware production line digital twin linking visual defect detection with bottleneck constraints, scrap/rework economics, and calibrated advisory confidence scores. | `Python` `Jupyter` `Streamlit` | [Repo ↗](https://github.com/hemanth-008/NeuraXproject) |
+| `03` | **[The Primer](https://github.com/hemanth-008/the-primer)** | KG–Class 12 adaptive AI tutor modeled as a directed lesson graph with live `EN / HI / TE` switching, interactive fraction visuals, and Gemini-powered reasoning checks. | `Next.js 16` `React 19` `Tailwind v4` `Supabase` | [**Live ↗**](https://the-primer-zeta.vercel.app) |
+| `04` | **[AthleteX](https://github.com/hemanth-008/athletex-platform)** | Two-sided grassroots sports talent discovery platform connecting athletes, scouts, and organizers via realtime achievement feeds, leaderboards, and live tournament brackets. | `Next.js 14` `shadcn/ui` `Framer Motion` `Supabase` | [**Live ↗**](https://athletex-platform.vercel.app) |
+| `05` | **[AgriSeniorJuniorGuide](https://github.com/hemanth-008/AgriSeniorJuniorGuide)** | Zero-dependency ICAR JRF EdTech command center and senior-junior academic mentorship portal built with modular ES6 JavaScript, custom CSS tokens, and SQL schemas. | `HTML5` `CSS3` `ES6 JS` `SQL` | [**Live ↗**](https://agriseniorjuniorguide.vercel.app) |
+| `06` | **[AI Digital Twin City](https://github.com/hemanth-008/AI_digital_twin_city)** | Interactive urban digital twin combining vector geospatial mapping, live time-series telemetry charts, and cloud persistence. | `TypeScript` `React 18` `MapLibre GL` `Recharts` | [Repo ↗](https://github.com/hemanth-008/AI_digital_twin_city) |
+| `07` | **[WildGuard AI (`my-app`)](https://github.com/hemanth-008/my-app)** | Wildfire risk prediction workbench pairing a trained ML classifier (`best_threshold.pkl`) with Folium geospatial mapping, Plotly analytics, and ReportLab PDF export. | `Python` `Streamlit` `Folium` `Plotly` | [Repo ↗](https://github.com/hemanth-008/my-app) |
 
 ---
 
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=hemanth-008&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=8b949e&ring_color=58a6ff" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=hemanth-008&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=161b22&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=8b949e&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff" />
-
-<br/>
-
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hemanth-008&layout=donut-vertical&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=8b949e" />
-
-</div>
-
----
-
-## 🗺️ Contribution Graph
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=hemanth-008&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area_color=161b22&area=true&hide_border=true" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=hemanth-008&bg_color=ffffff&color=0969da&line=0969da&point=24292f&area_color=ddf4ff&area=true&hide_border=true" />
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=hemanth-008&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area_color=161b22&area=true&hide_border=true" alt="Contribution Graph" />
-</picture>
-
----
-
-<div align="center">
-
-## 💡 Random Dev Quote
-
-[![Readme Quotes](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&border=true)](https://github.com/piyushsuthar/github-readme-quotes)
-
----
-
-### 🎯 2027 Goals
-
-`🔥 Open Source Contributions` · `🤖 Ship More AI Projects` · `📈 Grow the Community` · `🌍 Build for Impact`
-
----
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:58a6ff&height=120&section=footer"/>
-
-<sub>⚡ Crafted with passion by <strong>Hemanth Surya</strong> • Last updated Nov 2026</sub>
-
-</div>
+<p align="left">
+  <img src="./assets/blueprint-footer.svg" width="100%" alt="Hemanth Surya — Sheet 01 of 01 Revision Title Block" />
+</p>

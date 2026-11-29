@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 84" width="100%" role="img" aria-label="Blueprint Revision Title Block Footer">
+  <style>
+    .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace; }
+  </style>
+  <rect width="1000" height="84" fill="#0B2545" rx="2" />
+  <rect x="12" y="10" width="976" height="64" fill="#13315C" stroke="#8DD3FF" stroke-opacity="0.4" stroke-width="1" rx="2" />
+
+  <!-- Title Block vertical dividers -->
+  <line x1="290" y1="10" x2="290" y2="74" stroke="#1F4577" stroke-width="1" />
+  <line x1="560" y1="10" x2="560" y2="74" stroke="#1F4577" stroke-width="1" />
+  <line x1="780" y1="10" x2="780" y2="74" stroke="#1F4577" stroke-width="1" />
+
+  <g class="mono">
+    <text x="28" y="32" font-size="9" fill="#9FB6D3" letter-spacing="1">ENGINEER</text>
+    <text x="28" y="54" font-size="12" font-weight="700" fill="#EEF4ED">HEMANTH SURYA (@hemanth-008)</text>
+
+    <text x="308" y="32" font-size="9" fill="#9FB6D3" letter-spacing="1">DIRECT CONTACT</text>
+    <text x="308" y="54" font-size="12" fill="#8DD3FF">suryahemanth0@gmail.com</text>
+
+    <text x="578" y="32" font-size="9" fill="#9FB6D3" letter-spacing="1">ART DIRECTION</text>
+    <text x="578" y="54" font-size="11.5" fill="#EEF4ED">BLUEPRINT ENGINEER</text>
+
+    <text x="798" y="32" font-size="9" fill="#9FB6D3" letter-spacing="1">SHEET / REV</text>
+    <text x="798" y="54" font-size="12" font-weight="700" fill="#FFD166">01 OF 01 · 2026.11</text>
+  </g>
+</svg>
