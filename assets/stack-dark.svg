@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 96" width="100%" role="img" aria-label="Language Footprint Strip (Dark)">
+  <style>
+    .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+  </style>
+  <rect width="1000" height="96" fill="#181B21" stroke="#262B34" stroke-width="1.5" rx="2" />
+
+  <text x="24" y="28" class="mono" font-size="11" font-weight="700" fill="#E9ECF1" letter-spacing="1.2">CODEBASE FOOTPRINT  //  2,010,385 BYTES ACROSS 7 REPOSITORIES</text>
+  <text x="976" y="28" text-anchor="end" class="mono" font-size="10.5" fill="#9AA3B2">VERIFIED VIA GITHUB API</text>
+
+  <!-- Proportional Segmented Bar (width=952 from x=24 to x=976) -->
+  <!-- 32.4% = 308px, 22.9% = 218px, 18.0% = 171px, 13.0% = 124px, 8.3% = 79px, 5.4% = 52px -->
+  <rect x="24" y="42" width="308" height="14" fill="#2DE2A6" />
+  <rect x="332" y="42" width="218" height="14" fill="#FF4D8D" />
+  <rect x="550" y="42" width="171" height="14" fill="#E9ECF1" />
+  <rect x="721" y="42" width="124" height="14" fill="#9AA3B2" />
+  <rect x="845" y="42" width="79" height="14" fill="#4B5563" />
+  <rect x="924" y="42" width="52" height="14" fill="#262B34" />
+
+  <!-- Clean Legend Row -->
+  <g class="mono" font-size="10.5" fill="#9AA3B2">
+    <rect x="24" y="70" width="8" height="8" fill="#2DE2A6" />
+    <text x="38" y="78" fill="#E9ECF1">Python <tspan fill="#2DE2A6">32.4%</tspan></text>
+
+    <rect x="168" y="70" width="8" height="8" fill="#FF4D8D" />
+    <text x="182" y="78" fill="#E9ECF1">Jupyter <tspan fill="#FF4D8D">22.9%</tspan></text>
+
+    <rect x="318" y="70" width="8" height="8" fill="#E9ECF1" />
+    <text x="332" y="78" fill="#E9ECF1">TypeScript 18.0%</text>
+
+    <rect x="492" y="70" width="8" height="8" fill="#9AA3B2" />
+    <text x="506" y="78">HTML5 13.0%</text>
+
+    <rect x="632" y="70" width="8" height="8" fill="#4B5563" />
+    <text x="646" y="78">JS 8.3%</text>
+
+    <rect x="742" y="70" width="8" height="8" fill="#262B34" stroke="#9AA3B2" stroke-width="0.8" />
+    <text x="756" y="78">CSS &amp; Docker 5.4%</text>
+  </g>
+</svg>
