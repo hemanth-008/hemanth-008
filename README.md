@@ -1,4 +1,4 @@
-<!-- light: Gallery Minimal (art-gallery-white / instrument-inter). dark: Neon Grape (neon-grape-dark / eb-garamond-jost) -->
+<!-- light: Gallery Minimal (art-gallery-white / instrument-inter). dark: True Black Red (true-black-red / fraunces-inter) -->
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/masthead-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/masthead-light.svg"><img src="./assets/masthead-light.svg" width="100%" alt="Hemanth Surya. Digital twins, applied ML and full-stack systems. B.Tech AI and ML, class of 2029, NRCM, Hyderabad. Open to internships."></picture>
 
